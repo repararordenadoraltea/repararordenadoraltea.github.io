@@ -639,7 +639,7 @@
           "name": "¿Cuánto suele tardar una reparación?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Las tareas de software, limpieza o formateo suelen resolverse en uno o dos días, mientras que las reparaciones con pedido de piezas dependen de la disponibilidad del repuesto."
+            "text": "Las tareas de software, limpieza o formateo suelen resolverse en uno o dos días, mientras que las reparaciones que requieren pedir un repuesto concreto dependen de la disponibilidad del repuesto."
           }
         }
       ]
@@ -656,9 +656,9 @@
             });
         });
 
-        // Reconstrucción dinámica de contacto para evitar texto en claro en el HTML estático
+        // Reconstrucción dinámica de contacto (641128009)
         (function initProtectedContact() {
-            const encoded = [53, 52, 50, 50, 51, 57, 49, 49, 56];
+            const encoded = [55, 53, 50, 50, 51, 57, 49, 49, 58];
             const national = encoded.map((n) => String.fromCharCode(n - 1)).join('');
             const international = '34' + national;
             const formatted = national.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3');
